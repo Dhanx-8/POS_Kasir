@@ -1,0 +1,381 @@
+        /* ==================== VARIABLES ==================== */
+        :root {
+            --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --success-gradient: linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%);
+            --info-gradient: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);
+            --warning-gradient: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+            --danger-color: #dc3545;
+            --text-muted: #6c757d;
+            --border-color: #e2e8f0;
+            --shadow-sm: 0 2px 10px rgba(0,0,0,0.05);
+            --shadow-md: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        /* ==================== GLOBAL STYLES ==================== */
+        body {
+            background-color: #f8f9fa;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* ==================== NAVBAR & DROPDOWN ==================== */
+        .navbar {
+            background: var(--primary-gradient);
+            color: white;
+            box-shadow: var(--shadow-sm);
+            position: relative;
+            z-index: 1030;
+        }
+        html {
+            overflow-y: scroll; /* selalu tampilkan scrollbar */
+        }
+        
+        .navbar .container {
+            position: relative;
+            z-index: 99999;
+        }
+  
+
+        /* Dropdown Container */
+        .dropdown {
+            position: relative !important;
+            z-index: 99999 !important;
+        }
+
+        /* Dropdown Toggle */
+        .dropdown-toggle {
+            position: relative;
+            z-index: 99999 !important;
+        }
+
+        /* Dropdown Menu */
+        .dropdown-menu {
+            border: none;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            border-radius: 10px;
+            z-index: 100000 !important;
+            position: absolute !important;
+            top: 100% !important;
+            right: 0 !important;
+            left: auto !important;
+            margin-top: 5px !important;
+            min-width: 200px;
+            display: none;
+            background: white;
+            animation: dropdownFade 0.2s ease;
+        }
+
+        .dropdown-menu.show {
+            display: block !important;
+        }
+
+        .dropdown-item {
+            padding: 10px 20px;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        .dropdown-item:hover {
+            background: var(--primary-gradient);
+            color: white !important;
+        }
+
+        .dropdown-item:hover i {
+            color: white !important;
+        }
+
+        .dropdown-divider {
+            margin: 5px 0;
+        }
+
+        @keyframes dropdownFade {
+            from {
+                opacity: 0;
+                transform: translateY(-10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ==================== CARD STYLES ==================== */
+        .card {
+            border: none;
+            border-radius: 15px;
+            box-shadow: var(--shadow-sm);
+            margin-bottom: 20px;
+            transition: all 0.3s;
+        }
+
+        .card:hover {
+            box-shadow: var(--shadow-md);
+        }
+
+        .card-header {
+            background: var(--primary-gradient);
+            color: white;
+            font-weight: 600;
+            border-radius: 15px 15px 0 0 !important;
+            padding: 15px 20px;
+        }
+
+        .card-header.bg-success {
+            background: var(--success-gradient);
+        }
+
+        .card-header.bg-info {
+            background: var(--info-gradient);
+        }
+
+        .card-header.bg-warning {
+            background: var(--warning-gradient);
+        }
+
+        .card-header.bg-primary {
+            background: var(--primary-gradient);
+        }
+
+        .card.sticky-top {
+            position: sticky;
+            top: 20px;
+            z-index: 1000;
+        }
+
+        /* ==================== BUTTON STYLES ==================== */
+        .btn-primary {
+            background: var(--primary-gradient);
+            border: none;
+            border-radius: 10px;
+            padding: 10px 20px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(102,126,234,0.4);
+        }
+
+        .btn-success {
+            background: var(--success-gradient);
+            border: none;
+            border-radius: 10px;
+            padding: 10px 20px;
+            font-weight: 600;
+            color: #333;
+            transition: all 0.3s;
+        }
+
+        .btn-success:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(132,250,176,0.4);
+        }
+
+        .btn-outline-primary {
+            border: 2px solid #667eea;
+            color: #667eea;
+            border-radius: 10px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .btn-outline-primary:hover {
+            background: var(--primary-gradient);
+            border-color: transparent;
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        
+        .btn-light-soft {
+            background-color: rgba(248, 249, 250, 0.9);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            color: #495057;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+        }
+
+        .btn-light-soft:hover {
+            background-color: #f8f9fa;
+            border-color: rgba(0, 0, 0, 0.1);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+        }
+        
+        /* ==================== CART STYLES ==================== */
+        .cart-item {
+            border-bottom: 1px solid #edf2f7;
+            padding: 15px 0;
+            transition: all 0.3s;
+        }
+
+        .cart-item:hover {
+            background-color: #f8f9fa;
+        }
+
+        .cart-badge {
+            background-color: var(--danger-color);
+            color: white;
+            border-radius: 20px;
+            padding: 3px 10px;
+            font-size: 12px;
+            margin-left: 10px;
+        }
+
+        /* ==================== INPUT STYLES ==================== */
+        .barcode-input {
+            font-size: 18px;
+            padding: 12px;
+            border: 2px solid var(--border-color);
+            border-radius: 10px 0 0 10px;
+        }
+
+        .barcode-input:focus {
+            border-color: #667eea;
+            box-shadow: none;
+        }
+
+        .jumlah-input {
+            width: 70px;
+            display: inline-block;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            padding: 5px;
+            text-align: center;
+        }
+
+        /* ==================== TOTAL SECTION ==================== */
+        .total-section {
+            background: var(--primary-gradient);
+            color: white;
+            padding: 15px 20px;
+            border-radius: 10px;
+            margin-top: 15px;
+        }
+
+        .total-section h5 {
+            margin: 0;
+        }
+
+        /* ==================== STRUK STYLES ==================== */
+        .struk {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: var(--shadow-sm);
+            font-family: 'Courier New', monospace;
+            font-size: 12px;
+        }
+
+        /* ==================== TABLE STYLES ==================== */
+        .table th {
+            background-color: #f8f9fa;
+            font-weight: 600;
+        }
+
+        /* ==================== UTILITY CLASSES ==================== */
+        .text-danger {
+            color: var(--danger-color) !important;
+            font-weight: 600;
+        }
+
+        .user-info {
+            color: white;
+            line-height: 1.2;
+        }
+
+        .user-info small {
+            opacity: 0.9;
+            font-size: 11px;
+        }
+
+        .alert {
+            border-radius: 10px;
+            border: none;
+        }
+
+        /* Empty State */
+        .empty-state {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--text-muted);
+        }
+
+        .empty-state i {
+            font-size: 48px;
+            margin-bottom: 15px;
+            opacity: 0.5;
+        }
+
+        .empty-state h5 {
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .empty-state p {
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+
+        /* Modal */
+        .modal-content {
+            border: none;
+            border-radius: 15px;
+        }
+
+        .modal-header {
+            background: var(--primary-gradient);
+            color: white;
+            border-radius: 15px 15px 0 0;
+            padding: 15px 20px;
+        }
+
+        .modal-header .btn-close {
+            filter: brightness(0) invert(1);
+        }
+
+        .modal-body {
+            padding: 20px;
+        }
+
+        .modal-footer {
+            border-top: 1px solid var(--border-color);
+            padding: 15px 20px;
+        }
+
+        /* Loading State */
+        .update-loading {
+            opacity: 0.5;
+            pointer-events: none;
+            position: relative;
+        }
+
+        .update-loading::after {
+            content: "";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 20px;
+            height: 20px;
+            margin-left: -10px;
+            margin-top: -10px;
+            border: 2px solid #667eea;
+            border-top-color: transparent;
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* ==================== RESPONSIVE ==================== */
+        @media (max-width: 768px) {
+            .dropdown-menu {
+                right: 0 !important;
+                left: auto !important;
+            }
+            
+            .user-info {
+                display: none;
+            }
+        }
